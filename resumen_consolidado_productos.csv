@@ -1,0 +1,31 @@
+producto,categoria,ingreso_total,unidades_vendidas,transacciones,precio_promedio,ingreso_promedio_tx,inversion_mkt,n_campanhas,canales,participacion_ingreso_pct,supera_promedio_tx,ratio_ingreso_mkt
+Lámpara de mesa,Decoración,82276.38,1112.0,176,72.720625,467.47943181818187,15.93,3,"Email, RRSS, TV",5.61,False,5164.9
+Auriculares,Electrónica,74175.58,958.0,143,76.30272727272728,518.7103496503497,15.24,3,"Email, RRSS, TV",5.06,True,4867.2
+Microondas,Electrodomésticos,72562.89,912.0,135,79.176,537.5028888888888,14.190000000000001,3,"Email, RRSS, TV",4.95,True,5113.7
+Cafetera,Electrodomésticos,59607.31,765.0,117,79.0465811965812,509.464188034188,18.16,3,"Email, RRSS, TV",4.06,True,3282.3
+Cuadro decorativo,Decoración,54297.6,726.0,100,74.578,542.976,15.85,3,"Email, RRSS, TV",3.7,True,3425.7
+Smartphone,Electrónica,54132.44,665.0,101,81.39841584158415,535.9647524752476,15.8,3,"Email, RRSS, TV",3.69,True,3426.1
+Secadora,Electrodomésticos,52115.45,696.0,100,73.33890000000001,521.1545,14.59,3,"Email, RRSS, TV",3.55,True,3572.0
+Jarrón decorativo,Decoración,51130.88,672.0,100,74.53399999999999,511.30879999999996,13.27,3,"Email, RRSS, TV",3.49,True,3853.1
+Batidora,Electrodomésticos,50979.2,672.0,100,77.5372,509.792,15.280000000000001,3,"Email, RRSS, TV",3.47,True,3336.3
+Rincón de plantas,Decoración,50456.45,691.0,101,74.82386138613862,499.5688118811881,16.45,3,"Email, RRSS, TV",3.44,True,3067.3
+Freidora eléctrica,Electrodomésticos,50155.15,630.0,100,78.2513,501.55150000000003,13.559999999999999,3,"Email, RRSS, TV",3.42,True,3698.8
+Aspiradora,Electrodomésticos,50085.86,651.0,100,77.4474,500.8586,16.46,3,"Email, RRSS, TV",3.41,True,3042.9
+Horno eléctrico,Electrodomésticos,49913.9,633.0,100,75.6888,499.139,13.89,3,"Email, RRSS, TV",3.4,True,3593.5
+Lavadora,Electrodomésticos,48946.44,671.0,100,74.9534,489.4644,11.85,3,"Email, RRSS, TV",3.34,True,4130.5
+Proyector,Electrónica,48187.0,626.0,99,74.68040404040404,486.73737373737373,12.47,3,"Email, RRSS, TV",3.28,False,3864.2
+Adorno de pared,Decoración,48093.49,633.0,100,76.09779999999999,480.93489999999997,14.05,3,"Email, RRSS, TV",3.28,False,3423.0
+SmartWatch,Electrónica,47836.86,620.0,100,75.5358,478.3686,14.5,3,"Email, RRSS, TV",3.26,False,3299.1
+Parlantes Bluetooth,Electrónica,47779.46,660.0,99,73.58357142857142,487.5455102040816,13.370000000000001,3,"Email, RRSS, TV",3.26,False,3573.6
+Televisor,Electrónica,47038.04,632.0,100,73.8153,470.3804,13.13,3,"Email, RRSS, TV",3.21,False,3582.5
+Espejo decorativo,Decoración,46783.31,635.0,100,75.66329999999999,467.8331,14.89,3,"Email, RRSS, TV",3.19,False,3141.9
+Laptop,Electrónica,46179.48,617.0,100,75.3262,461.7948,15.19,3,"Email, RRSS, TV",3.15,False,3040.1
+Consola de videojuegos,Electrónica,46174.409999999996,623.0,99,76.34686868686869,466.4081818181818,12.77,3,"Email, RRSS, TV",3.15,False,3615.9
+Elementos de cerámica,Decoración,45411.09,636.0,100,71.61151515151515,458.6978787878788,16.87,3,"Email, RRSS, TV",3.1,False,2691.8
+Cámara digital,Electrónica,45217.96,638.0,100,72.0107,452.1796,16.4,3,"Email, RRSS, TV",3.08,False,2757.2
+Plancha de vapor,Electrodomésticos,45196.63,632.0,100,73.0392,451.9663,14.120000000000001,3,"Email, RRSS, TV",3.08,False,3200.9
+Cortinas,Decoración,44865.03,610.0,100,73.6499,448.6503,17.36,3,"Email, RRSS, TV",3.06,False,2584.4
+Alfombra,Decoración,44773.06,615.0,100,74.0983,447.7306,17.46,3,"Email, RRSS, TV",3.05,False,2564.3
+Tablet,Electrónica,25856.57,374.0,58,71.38258620689655,445.80293103448275,12.72,3,"Email, RRSS, TV",1.76,False,2032.7
+Heladera,Electrodomésticos,25736.8,330.0,48,74.12770833333333,536.1833333333333,13.11,3,"Email, RRSS, TV",1.75,True,1963.1
+Candelabro,Decoración,11128.800000000001,160.0,24,74.59541666666667,463.70000000000005,14.65,3,"Email, RRSS, TV",0.76,False,759.6

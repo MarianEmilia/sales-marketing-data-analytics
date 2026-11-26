@@ -1,0 +1,11 @@
+# Entorno virtual y archivos temporales de Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Presentación y archivos de entrega
+Presentacion_Final.pptx
