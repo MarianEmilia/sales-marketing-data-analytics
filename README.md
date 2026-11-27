@@ -12,9 +12,9 @@ sales-marketing-data-analytics/
 │   ├── clientes.csv                                    # Base de datos demográfica y perfil de clientes
 │   ├── marketing.csv                                   # Registros de campañas, canales e inversión publicitaria
 │   └── ventas.csv                                      # Transacciones históricas y detalle de operaciones
-├── Pre_entrega_DAPY.ipynb                              # Notebook principal con limpieza, análisis exploratorio y visualizaciones
+├── analisis_datos.ipynb                                # Notebook principal con limpieza, análisis exploratorio y visualizaciones
 ├── resumen_consolidado_productos.csv                   # Dataset procesado con métricas consolidadas por producto
-├── Presentacion_Final_DAPY_Mariana_Mazzoccoli.pdf      # Presentación ejecutiva de resultados
+├── Presentacion_Final.pdf                              # Presentación ejecutiva de resultados
 ├── .gitignore                                          # Exclusión de archivos
 └── README.md                                           # Documentación del proyecto
 ```
